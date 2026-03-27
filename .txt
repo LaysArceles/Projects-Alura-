@@ -1,0 +1,40 @@
+//Screen Sound
+// using System.Runtime.Versioning;
+
+// string mensageminicial = "Boas Vindas ao Screen Sound";
+// Console.WriteLine(mensageminicial);
+
+// String course = "Scharp";
+// Console.WriteLine(course);
+
+// String name = "Lays";
+// String Lastname = "Arceles";
+// String[] teacherList ={"Marcelo", "This", "Fernado"};
+// int nota = 6;
+// string musica = "Yesterday";
+// if (nota <= "6")
+// {
+//     Console.WriteLine(musica + " -> essa música não é tão boa");
+// }
+// else
+// {
+//     Console.WriteLine(musica + " -> essa música é ótima");
+// }
+// var notasAlunos = new Dictionary<string, Dictionary<string, List<int>>> {
+//     { "Ana", new Dictionary<string, List<int>> {
+//         { "C#", new List<int> { 8, 7, 6 } },
+//         { "Java", new List<int> { 7, 6, 5 } },
+//         { "Python", new List<int> { 9, 8, 8 } }
+//     }},
+//     { "Maria", new Dictionary<string, List<int>> {
+//         { "C#", new List<int> { 6, 5, 4 } },
+//         { "Java", new List<int> { 8, 7, 6 } },
+//         { "Python", new List<int> { 6, 10, 5 } }
+//     }},
+//     { "Luiza", new Dictionary<string, List<int>> {
+//         { "C#", new List<int> { 2, 3, 10 } },
+//         { "Java", new List<int> { 8, 8, 8 } },
+//         { "Python", new List<int> { 7, 7, 7 } }
+//     }}
+// };
+// notasAlunos();
